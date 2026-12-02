@@ -44,3 +44,16 @@ A identidade deve ser moderna, minimalista, profissional e tecnicamente sofistic
 - Efeitos 3D desnecessários.
 - Carrosséis automáticos.
 - Conteúdo artificial gerado para parecer experiência profissional.
+
+## Definição aprofundada da Fase 02
+
+A Fase 02 recomenda como direcção principal o conceito **Editorial Minimalista**, com detalhes técnico-autoriais discretos.
+
+- Página principal organizada como narrativa: apresentação, competências, projecto em destaque, percurso e contacto.
+- Paleta neutra em azul ardósia com verde acinzentado como cor de destaque.
+- Tipografia `DM Sans` para textos e `IBM Plex Mono` para elementos técnicos e metadados.
+- Conteúdo predominantemente em grelha editorial, com projectos apresentados por listagem detalhada em vez de excesso de cards.
+- Animações suaves e funcionais, desativadas pela preferência de movimento reduzido.
+- CSS Modules recomendado sobre Tailwind para esta primeira implementação.
+
+As decisões completas, referências, wireframes e especificações estão nos documentos `11` a `18`.

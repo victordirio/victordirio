@@ -1,0 +1,75 @@
+.groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.groups li {
+  display: flex;
+  min-height: 76px;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.groups li > ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.groups li > ul li {
+  display: inline-flex;
+  min-height: auto;
+  gap: var(--space-2);
+  padding: 0;
+  border: 0;
+}
+
+.groups li > ul li > span:first-child {
+  font-size: 0.8rem;
+}
+
+.groups li > ul .status {
+  text-transform: capitalize;
+}
+
+.groups li:nth-child(odd) {
+  margin-right: var(--space-7);
+}
+
+.groups li:nth-child(even) {
+  margin-left: var(--space-7);
+}
+
+.groups li > span:first-child {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.status {
+  color: var(--color-text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-align: right;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .groups {
+    grid-template-columns: 1fr;
+  }
+
+  .groups li:nth-child(n) {
+    margin-inline: 0;
+  }
+}

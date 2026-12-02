@@ -21,6 +21,8 @@ build/
 .vscode/
 .cache/
 coverage/
+playwright-report/
+test-results/
 
 # Package manager files generated locally
 npm-debug.log*

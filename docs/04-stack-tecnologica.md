@@ -1,6 +1,8 @@
 # 04. Stack tecnológica
 
-## Recomendação proposta
+## Stack recomendada e aprovada para a Fase 03
+
+A stack foi confirmada no pedido de implementação da Fase 03. A recomendação foi mantida sem adicionar dependências opcionais sem necessidade.
 
 Para o início, recomenda-se:
 
@@ -23,6 +25,11 @@ HTML5, CSS3, JavaScript, TypeScript, React.js, Vite, Tailwind CSS, Python, FastA
 
 Nenhuma delas deve ser apresentada como competência dominada sem confirmação do proprietário.
 
-## Decisão antes da implementação
+## Decisões de implementação
 
-Apenas inicializar React, TypeScript e Vite após aprovação explícita da stack. Não instalar Tailwind, Framer Motion ou React Router nesta fase.
+- React, TypeScript Strict e Vite foram inicializados.
+- CSS Modules e tokens CSS foram adoptados.
+- Lucide React é usado para ícones pontuais.
+- Vitest e React Testing Library cobrem os comportamentos principais.
+- ESLint e Prettier foram configurados.
+- Tailwind, Framer Motion e React Router não foram adicionados por não serem necessários à página actual.

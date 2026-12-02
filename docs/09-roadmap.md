@@ -12,25 +12,34 @@ Estado: concluída.
 
 ## Fase 02 — Identidade visual e prototipagem
 
-- Aprovar direcção visual.
-- Escolher paleta e tipografia.
-- Criar wireframes.
-- Definir hierarquia das secções.
-- Validar a estrutura do conteúdo.
+Estado: concluída; especificação e identidade visual adoptadas para a implementação.
+
+- Direcção visual definida.
+- Três conceitos documentados.
+- Sistema de design detalhado.
+- Wireframes desktop, tablet e mobile definidos.
+- Especificação visual consolidada.
+- Execução ainda sujeita à aprovação de Víctor Dirio.
 
 ## Fase 03 — Implementação frontend
 
-- Inicializar a stack aprovada.
-- Criar layout e componentes.
-- Implementar navegação e secções.
-- Configurar tema claro e escuro.
+Estado: implementação concluída; revisão final do proprietário pendente.
+
+- Aplicação React, TypeScript e Vite criada.
+- Design System e layout responsivo implementados.
+- Navegação, secções e estados honestos de conteúdo pendente criados.
+- Tema escuro não implementado; requer aprovação.
 
 ## Fase 04 — Conteúdo e integração
 
-- Inserir dados reais.
-- Adicionar projectos confirmados.
-- Inserir formação e experiência.
-- Adicionar currículo, fotografias e ligações profissionais.
+Estado: auditoria de fontes realizada; validação do proprietário pendente.
+
+- Inventariar Aurio Burger, Oficina Tecnoluxe, Txully Creme e Qualidade do Código.
+- Integrar apenas o projecto académico com repositório e histórico públicos.
+- Limitar a atribuição individual ao que o histórico público demonstra.
+- Manter estado, biografia, competências, formação e contactos não confirmados como pendentes.
+- Solicitar URLs e confirmação de autoria/contributo dos restantes projectos.
+- Registar fontes e lacunas em `docs/19`–`docs/24`.
 
 ## Fase 05 — Optimização e testes
 
@@ -39,6 +48,7 @@ Estado: concluída.
 - Optimizar imagens e performance.
 - Validar SEO.
 - Testar navegadores e estados de interface.
+- Revalidar a apresentação depois da confirmação dos dados pendentes.
 
 ## Fase 06 — Publicação
 
