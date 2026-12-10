@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="title">
+  <title id="title">Victor Pedro profile footer</title>
+  <rect width="1200" height="170" rx="24" fill="#F6F8FA"/>
+  <line x1="120" y1="85" x2="1080" y2="85" stroke="#D0D7DE"/>
+  <circle cx="600" cy="85" r="38" fill="#FFFFFF" stroke="#0969DA" stroke-width="2"/>
+  <text x="600" y="92" text-anchor="middle" fill="#0969DA" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">VP</text>
+  <text x="600" y="145" text-anchor="middle" fill="#57606A" font-family="Segoe UI,Arial,sans-serif" font-size="16">Designed with purpose · Victor Pedro</text>
+</svg>
