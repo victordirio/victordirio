@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="230" viewBox="0 0 1056 230" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub coding activity</title>
+  <desc id="desc">Open Victor Pedro's GitHub contribution activity</desc>
+  <rect width="1056" height="230" rx="20" fill="#161B22" stroke="#30363D"/>
+  <g fill="#58A6FF" opacity=".85">
+    <rect x="62" y="128" width="22" height="52" rx="5"/>
+    <rect x="94" y="108" width="22" height="72" rx="5"/>
+    <rect x="126" y="138" width="22" height="42" rx="5"/>
+    <rect x="158" y="82" width="22" height="98" rx="5"/>
+    <rect x="190" y="118" width="22" height="62" rx="5"/>
+  </g>
+  <text x="270" y="92" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700">Coding activity</text>
+  <text x="270" y="132" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="20">View contributions, repositories and commit history</text>
+  <rect x="270" y="158" width="260" height="42" rx="8" fill="#238636"/>
+  <text x="400" y="185" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">OPEN GITHUB PROFILE</text>
+  <a href="https://github.com/victordirio">
+    <rect x="0" y="0" width="1056" height="230" rx="20" fill="transparent"/>
+  </a>
+</svg>

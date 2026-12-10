@@ -69,14 +69,22 @@
 
 ## Projetos em destaque · Featured projects
 
-### Portfolio
+<div align="center">
+  <table>
+    <tr>
+      <td width="100%" align="left">
+        <h3>Portfolio</h3>
+        <p><b>PT:</b> Aplicação web pessoal desenvolvida com React, TypeScript e Vite.</p>
+        <p><b>EN:</b> Personal web application developed with React, TypeScript and Vite.</p>
+        <a href="https://github.com/victordirio/portfolio">
+          <img alt="View Portfolio repository" src="https://img.shields.io/badge/Ver%20repositório-0D1117?style=for-the-badge&logo=github&logoColor=white">
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
 
-Aplicação web pessoal desenvolvida com React, TypeScript e Vite.  
-Personal web application developed with React, TypeScript and Vite.
-
-[![Repository](https://img.shields.io/badge/Ver%20repositório-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/victordirio/portfolio)
-
-> Project descriptions and live links should be updated after the final project metadata is confirmed.
+> Screenshots, live demos and additional project descriptions await confirmed project metadata.
 
 ---
 
@@ -88,9 +96,7 @@ Personal web application developed with React, TypeScript and Vite.
 
 </div>
 
-<!--
-Additional social links are intentionally omitted until Victor confirms their URLs.
--->
+**Other profiles:** not listed until Victor confirms the official URLs.
 
 ---
 
@@ -115,9 +121,12 @@ Additional social links are intentionally omitted until Victor confirms their UR
 ## Atividade · Coding activity
 
 <div align="center">
-
-[![Victor Pedro's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=victordirio&theme=github-compact&hide_border=true&area=true)](https://github.com/victordirio)
-
+  <a href="https://github.com/victordirio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/ui/activity/activity-card-dark.svg">
+      <img alt="View Victor Pedro's GitHub coding activity" src="assets/ui/activity/activity-card-light.svg" width="88%">
+    </picture>
+  </a>
 </div>
 
 ---

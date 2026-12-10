@@ -3,8 +3,8 @@
   <desc id="desc">Student and emerging technology professional</desc>
   <rect width="1056" height="230" rx="20" fill="#F6F8FA" stroke="#D0D7DE"/>
   <rect x="28" y="28" width="174" height="174" rx="87" fill="#FFFFFF" stroke="#0969DA" stroke-width="3"/>
-  <circle cx="115" cy="92" r="34" fill="#D0D7DE"/>
-  <path d="M64 170 C70 132 160 132 166 170Z" fill="#D0D7DE"/>
+  <circle cx="115" cy="115" r="58" fill="#0969DA" opacity=".10"/>
+  <text x="115" y="128" text-anchor="middle" fill="#0969DA" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="700">VP</text>
   <text x="238" y="78" fill="#24292F" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700">Victor Pedro</text>
   <text x="238" y="116" fill="#0969DA" font-family="Segoe UI,Arial,sans-serif" font-size="20">Computer Science Student</text>
   <text x="238" y="150" fill="#57606A" font-family="Segoe UI,Arial,sans-serif" font-size="18">Emerging technology professional</text>
