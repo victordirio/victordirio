@@ -18,9 +18,9 @@
 
 ## Sobre mim · About me
 
-🇧🇷 **Olá! Sou Victor Pedro.** Sou um estudante de Ciência da Computação e profissional em formação na área tecnológica. Gosto de transformar ideias em interfaces claras, experiências úteis e soluções bem estruturadas.
+**Olá! Sou Victor Pedro.** Sou um estudante de Ciência da Computação e profissional em formação na área tecnológica. Gosto de transformar ideias em interfaces claras, experiências úteis e soluções bem estruturadas.
 
-🇬🇧 **Hello! I'm Victor Pedro.** I'm a Computer Science student and an emerging technology professional. I enjoy turning ideas into clear interfaces, useful experiences, and well-structured solutions.
+**Hello! I'm Victor Pedro.** I'm a Computer Science student and an emerging technology professional. I enjoy turning ideas into clear interfaces, useful experiences, and well-structured solutions.
 
 <br>
 
