@@ -25,10 +25,11 @@
 <br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/profile/profile-card-dark.svg">
-    <img alt="Victor Pedro profile card" src="assets/ui/profile/profile-card-light.svg" width="88%">
-  </picture>
+  <img
+    alt="Victor Pedro"
+    src="assets/images/victor-illustration.png"
+    width="280"
+  >
 </div>
 
 ---
