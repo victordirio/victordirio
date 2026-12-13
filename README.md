@@ -10,7 +10,9 @@
 <div align="center">
 
 [![GitHub followers](https://img.shields.io/github/followers/victordirio?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=2F81F7)](https://github.com/victordirio)
-[![Profile views](https://komarev.com/ghpvc/?username=victordirio&style=for-the-badge&color=2F81F7&label=PROFILE+VIEWS&base=1000)](https://github.com/victordirio)
+[![Public repositories](https://img.shields.io/github/repos/victordirio?style=for-the-badge&logo=github&logoColor=white&label=PUBLIC%20REPOS&color=2F81F7)](https://github.com/victordirio?tab=repositories)
+[![Profile repository stars](https://img.shields.io/github/stars/victordirio/victordirio?style=for-the-badge&logo=github&logoColor=white&label=PROFILE%20REPO%20STARS&color=2F81F7)](https://github.com/victordirio/victordirio)
+[![Profile views](https://komarev.com/ghpvc/?username=victordirio&style=for-the-badge&color=2F81F7&label=PROFILE+VIEWS)](https://github.com/victordirio)
 
 </div>
 
@@ -93,6 +95,9 @@
         <a href="https://github.com/victordirio/portfolio">
           <img alt="View Portfolio repository" src="https://img.shields.io/badge/Ver%20repositório-0D1117?style=for-the-badge&logo=github&logoColor=white">
         </a>
+        <a href="https://github.com/victordirio/portfolio">
+          <img alt="Portfolio repository stars" src="https://img.shields.io/github/stars/victordirio/portfolio?style=for-the-badge&logo=github&logoColor=white&label=stars">
+        </a>
       </td>
     </tr>
     <tr>
@@ -102,6 +107,9 @@
         <p><b>EN:</b> Admissions portal developed with PHP and web technologies.</p>
         <a href="https://github.com/victordirio/portal-admissoes-imetro">
           <img alt="View Portal de Admissões IMETRO repository" src="https://img.shields.io/badge/Ver%20repositório-0D1117?style=for-the-badge&logo=github&logoColor=white">
+        </a>
+        <a href="https://github.com/victordirio/portal-admissoes-imetro">
+          <img alt="Portal de Admissões IMETRO repository stars" src="https://img.shields.io/github/stars/victordirio/portal-admissoes-imetro?style=for-the-badge&logo=github&logoColor=white&label=stars">
         </a>
       </td>
     </tr>
@@ -113,6 +121,9 @@
         <a href="https://github.com/victordirio/Viora">
           <img alt="View Viora repository" src="https://img.shields.io/badge/Ver%20repositório-0D1117?style=for-the-badge&logo=github&logoColor=white">
         </a>
+        <a href="https://github.com/victordirio/Viora">
+          <img alt="Viora repository stars" src="https://img.shields.io/github/stars/victordirio/Viora?style=for-the-badge&logo=github&logoColor=white&label=stars">
+        </a>
       </td>
     </tr>
     <tr>
@@ -122,6 +133,9 @@
         <p><b>EN:</b> Python project focused on code quality practices and studies.</p>
         <a href="https://github.com/victordirio/Qualidade_De_Codigo">
           <img alt="View Qualidade de Código repository" src="https://img.shields.io/badge/Ver%20repositório-0D1117?style=for-the-badge&logo=github&logoColor=white">
+        </a>
+        <a href="https://github.com/victordirio/Qualidade_De_Codigo">
+          <img alt="Qualidade de Código repository stars" src="https://img.shields.io/github/stars/victordirio/Qualidade_De_Codigo?style=for-the-badge&logo=github&logoColor=white&label=stars">
         </a>
       </td>
     </tr>
@@ -151,8 +165,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=victordirio&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github">
-  <img height="180" alt="Víctor Dirio Calunga Pedro GitHub stats" src="https://github-readme-stats.vercel.app/api?username=victordirio&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=0969DA&icon_color=0969DA&text_color=24292F&rank_icon=github">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=victordirio&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github">
+  <img height="180" alt="Víctor Dirio Calunga Pedro GitHub stats" src="https://github-readme-stats.vercel.app/api?username=victordirio&show_icons=true&include_all_commits=true&hide_border=true&bg_color=ffffff&title_color=0969DA&icon_color=0969DA&text_color=24292F&rank_icon=github">
 </picture>
 
 <picture>
