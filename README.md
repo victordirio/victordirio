@@ -10,9 +10,7 @@
 <div align="center">
 
 [![GitHub followers](https://img.shields.io/github/followers/victordirio?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=2F81F7)](https://github.com/victordirio)
-[![Public repositories](https://img.shields.io/github/repos/victordirio?style=for-the-badge&logo=github&logoColor=white&label=PUBLIC%20REPOS&color=2F81F7)](https://github.com/victordirio?tab=repositories)
-[![Profile repository stars](https://img.shields.io/github/stars/victordirio/victordirio?style=for-the-badge&logo=github&logoColor=white&label=PROFILE%20REPO%20STARS&color=2F81F7)](https://github.com/victordirio/victordirio)
-[![Profile views](https://komarev.com/ghpvc/?username=victordirio&style=for-the-badge&color=2F81F7&label=PROFILE+VIEWS)](https://github.com/victordirio)
+[![Profile views](https://komarev.com/ghpvc/?username=victordirio&style=for-the-badge&color=2F81F7&label=PROFILE+VIEWS&base=1000)](https://github.com/victordirio)
 
 </div>
 
