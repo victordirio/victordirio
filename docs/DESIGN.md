@@ -2,7 +2,7 @@
 
 ## Direction
 
-Victor Pedro's profile uses a premium technology aesthetic: dark graphite surfaces, clean white
+Víctor Dirio Calunga Pedro's profile uses a premium technology aesthetic: dark graphite surfaces, clean white
 space, blue accents, precise typography, and restrained motion.
 
 ## Palette
